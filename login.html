@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة الخدمات الإلكترونية - وزارة الصحة الفلسطينية</title>
+
+    <!-- Fonts and external resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Website icon -->
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+
+    <!-- CSS files -->
+    <link href="css/fontscairo.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="login-page">
+
+
+    <main class="main-wrapper">
+        <div class="dashboard-grid">
+
+            <!-- Employee login card -->
+            <section class="glass-card login-section">
+
+
+                <!-- Ministry logo and title -->
+                <a href="https://www.moh.gov.ps/portal/" class="brand2">
+                    <img class="nav-logo-img" src="img/logo.png" alt="شعار دولة فلسطين">
+
+                    <div class="text">
+                        <h1>وزارة الصحة الفلسطينية</h1>
+                    </div>
+                </a>
+
+
+                <!-- Login description -->
+                <div class="header-area">
+                    <p>سجل دخولك كموظف، أو استخدم الدخول الموحد</p>
+                </div>
+
+
+                <!-- Employee login form (Backend integration) -->
+                <form onsubmit="handleMockSubmit(event)" novalidate>
+
+
+                    <!-- Employee username field -->
+                    <div class="form-group">
+                        <label for="identity">اسم المستخدم للموظف</label>
+
+                        <div class="field-wrapper">
+                            <input type="text" id="identity" placeholder="اسم المستخدم" required>
+                            <i class="fa-regular fa-user"></i>
+                        </div>
+                    </div>
+
+
+                    <!-- Employee password field -->
+                    <div class="form-group">
+                        <label for="password">كلمة المرور</label>
+
+                        <div class="field-wrapper">
+                            <input type="password" id="password" placeholder="••••••••" required>
+
+                            <i class="fa-solid fa-lock"></i>
+
+                            <!-- Show / hide password -->
+                            <i class="fa-regular fa-eye password-toggle" onclick="togglePasswordView()"></i>
+                        </div>
+                    </div>
+
+
+                    <!-- Login options -->
+                    <div class="meta-actions">
+
+                        <!-- Remember password option -->
+                        <label class="check-container">
+                            <input type="checkbox" id="remember">
+                            <span>تذكر كلمة المرور</span>
+                        </label>
+
+
+                        <!-- Forgot password page -->
+                        <a href="forgot_password.html" class="forgot-link">
+                            نسيت كلمة المرور؟
+                        </a>
+
+                    </div>
+
+
+                    <!-- Submit login button -->
+                    <button type="submit" class="btn-action2 btn-submit" id="submit-btn-text">
+                        <i class="fa-solid fa-right-to-bracket"></i>
+                        <span>تسجيل دخول الموظفين</span>
+                    </button>
+
+
+                </form>
+
+
+                <!-- Divider between employee login and SSO -->
+                <div class="divider-container">
+                    أو من خلال بوابة المواطن
+                </div>
+
+
+                <!-- Citizen Single Sign-On (SSO) -->
+                <a href="https://ssoidp.gov.ps/sso/module.php/core/loginuserpass.php?AuthState=_bc5e14bc6ee9a4696178bb2524388df651a07d97b9%3Ahttps%3A%2F%2Fssoidp.gov.ps%2Fsso%2Fsaml2%2Fidp%2FSSOService.php%3Fspentityid%3Dhttps%253A%252F%252Fapps.moh.gov.ps%252Fsimplesamlphp%252Fmodule.php%252Fsaml%252Fsp%252Fmetadata.php%252Fdefault-sp%26cookieTime%3D1782154862%26RelayState%3Dhttp%253A%252F%252Fapps.sehatty.ps%252Fperm%252Findex.php%252FLogsam%252Findex%252F0"
+                    class="btn-action2 btn-sso">
+
+                    <i class="fa-solid fa-fingerprint"></i>
+
+                    <span>
+                        نظام الدخول الموحد للمواطنين (SSO)
+                    </span>
+
+                </a>
+
+
+                <!-- Technical support link -->
+                <div class="trouble-text">
+                    <span>تواجه مشكلة تقنية؟</span>
+                    <a href="https://api.whatsapp.com/send/?phone=%2B972598031152&text&type=phone_number&app_absent=0"
+                        target="_blank">تقديم طلب دعم فني للأنظمة</a>
+                </div>
+
+
+            </section>
+
+
+
+            <!-- Success login popup -->
+            <div class="custom-popup-overlay" id="successModal">
+
+
+                <div class="custom-popup-card">
+
+
+                    <!-- Success icon -->
+                    <div class="popup-icon-box">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+
+
+                    <h2>تم تسجيل الدخول بنجاح</h2>
+
+
+                    <p>
+                        مرحباً بك في بوابة الخدمات الرقمية.
+                    </p>
+
+
+                    <!-- Redirect after successful login -->
+                    <button class="custom-popup-btn" onclick="window.location.href='index.html'">
+
+                        موافق
+
+                    </button>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+    </main>
+
+
+
+    <!-- JavaScript files -->
+    <script src="js/validations.js"></script>
+    <script src="js/custom.js"></script>
+
+
+</body>
+
+</html>

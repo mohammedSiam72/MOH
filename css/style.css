@@ -1,0 +1,4124 @@
+        /* ===========================================================
+           GLOBAL VARIABLES
+           Contains all reusable colors, gradients, shadows,
+           transitions, and theme settings used across the website
+        =========================================================== */
+
+        :root {
+            /* Index */
+
+            /* Main background gradient used for header/footer and primary sections */
+            --bg-gradient: linear-gradient(135deg,
+                    #37B7F3 0%,
+                    #229ED9 45%,
+                    #0077B5 100%);
+
+            /* Main primary color */
+            --primary:
+                #0077B5;
+
+            /* Primary hover color */
+            --primary-hover: #229ED9;
+
+            /* Main text color variable */
+            --text-main: --icon-gradient:linear-gradient(135deg,
+                    #667eea 0%,
+                    #764ba2 100%);
+
+            /* Navigation text color */
+            --text-nav: #FFFFFF;
+
+            /* Secondary muted text color */
+            --text-muted: #0077B5;
+
+            /* Secondary theme color */
+            --text-second: #37B7F3;
+
+            /* Light borders color */
+            --border-light: rgba(0, 154, 135, 0.1);
+
+            /* Default soft shadow */
+            --shadow-soft: 0 8px 30px rgba(0, 0, 0, 0.184);
+
+            /* Global animation transition */
+            --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+
+
+            /* Extra theme colors */
+            --blue: #229ED9;
+            --dark: #0f172a;
+            --muted: #64748b;
+            --purple: #6366f1;
+            --red: #ef4444;
+
+
+            /* ----------------------------------------------------------------------- */
+
+
+            /* ===========================================================
+               LOGIN PAGE VARIABLES
+               Colors and effects used only for login pages
+            =========================================================== */
+
+            /* Login */
+
+            --primary1: #73b5a1;
+
+            /* Input background color */
+            --input1: rgba(14, 123, 142, 0.342);
+
+            /* Dark primary login color */
+            --primary-dark1: #028074;
+
+            /* Secondary login color */
+            --secondary1: #02c39a;
+
+            /* Orange accent color */
+            --accent-orange1: #f3722c;
+
+            /* Login main text color */
+            --text-main1: #0e7a8e;
+
+            /* Login muted text */
+            --text-muted1: #6c757d;
+
+            /* Login background gradient */
+            --bg-gradient1: linear-gradient(135deg, #e1f0ec 20%, #73b5a1 100%);
+
+            /* White color */
+            --white1: #ffffff;
+
+            /* Login card shadow */
+            --card-shadow1: 0 10px 30px rgba(0, 0, 0, 0.06),
+                0 20px 60px #0076b517;
+
+            /* Login transition effect */
+            --transition1: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+
+        /* ===========================================================
+           GLOBAL RESET
+           Removes default browser spacing and applies base settings
+        =========================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+            text-decoration: none;
+
+        }
+
+
+        /* ===========================================================
+           BODY STYLE
+           Main page layout and global structure
+        =========================================================== */
+
+        body {
+            background: white;
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+
+        /* ===========================================================
+           PROFILE TOP BAR
+           Contains user information section and profile actions
+        =========================================================== */
+
+        .top-profile-bar {
+            order: 1;
+            /* Desktop Order */
+            background: #ffffff;
+            border-bottom: 1px solid var(--border-light);
+            padding: 10px 4%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 990;
+        }
+
+
+        /* ===========================================================
+           USER INFORMATION AREA
+           User icon, name, and details container
+        =========================================================== */
+
+        .user-side {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .user-p {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+        }
+
+        /* User avatar circle icon */
+
+        .user-icon {
+            width: 45px;
+            height: 45px;
+            background: #0076b520;
+            color: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+        }
+
+
+        /* User main name */
+
+        .user-details strong {
+            display: block;
+            font-size: 15px;
+            color: var(--text-main);
+        }
+
+
+        /* User secondary information */
+
+        .user-details span {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+
+        /* ===========================================================
+           PROFILE ACTION BUTTONS CONTAINER
+           Contains home, password and logout buttons
+        =========================================================== */
+
+        .profile-menu {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+
+        /* General style for all action buttons */
+
+        .btn-action {
+            text-decoration: none;
+            padding: 8px 18px;
+            border-radius: 25px;
+            font-size: 13px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: var(--transition);
+        }
+
+
+        /* ===========================================================
+           CHANGE PASSWORD BUTTON STYLE
+        =========================================================== */
+
+        .btn-password {
+            background:
+                rgba(99, 102, 241, .10);
+            color: var(--purple);
+
+        }
+
+
+        /* Password button hover animation */
+
+        .btn-password:hover {
+
+
+            background:
+                linear-gradient(135deg,
+                    #6366f1,
+                    #8b5cf6);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow:
+
+                0 12px 25px rgba(99, 102, 241, .30);
+
+
+        }
+
+
+        /* ===========================================================
+           HOME BUTTON STYLE
+        =========================================================== */
+
+        .btn-home {
+            background:
+                linear-gradient(145deg,
+                    #e8f8ff,
+                    #f3f6ff);
+            color: var(--primary-hover);
+        }
+
+
+        /* Home button hover animation */
+
+        .btn-home:hover {
+            background: var(--icon-gradient);
+            color: #fff;
+
+
+
+            transform: translateY(-3px);
+            box-shadow:
+
+                0 12px 25px rgba(24, 19, 160, 0.25);
+        }
+
+
+
+        /* ===========================================================
+           LOGOUT BUTTON STYLE
+        =========================================================== */
+
+
+        /* تسجيل خروج */
+
+
+        .btn-logout {
+
+
+            background:
+
+                rgba(239, 68, 68, .10);
+
+
+            color: var(--red);
+
+
+        }
+
+
+        /* Logout button hover animation */
+
+        .btn-logout:hover {
+
+
+            background:
+                linear-gradient(135deg,
+                    #ef4444,
+                    #f97316);
+
+            color: white;
+            transform: translateY(-3px);
+            box-shadow:
+
+                0 12px 25px rgba(239, 68, 68, .25);
+
+
+        }
+
+
+
+        /* Icon animation inside buttons */
+
+        .btn-action i {
+            transition: .3s;
+        }
+
+
+        /* Scale icon when button is hovered */
+
+        .btn-action:hover i {
+            transform: scale(1.15);
+
+        }
+
+        /* ===========================================================
+           HOME PAGE HEADER
+           Sticky navigation header section
+        =========================================================== */
+
+
+        /* home page */
+        /* Sticky Header */
+
+        header {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+                0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            order: 2;
+            /* Desktop Order */
+            position: sticky;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            background: var(--bg-gradient);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0, 168, 150, 0.06);
+            padding: 15px 4%;
+            display: flex;
+            align-items: center;
+            transition: background 0.3s ease, box-shadow 0.3s ease;
+        }
+
+
+        /* Header style after scrolling */
+
+        header.scrolled {
+            background: var(--bg-gradient);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+
+
+        /* ===========================================================
+           BRAND / LOGO AREA
+           Contains logo image, icon and website title
+        =========================================================== */
+
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+
+
+        /* Brand icon */
+
+        .brand i {
+            font-size: 28px;
+            color: var(--text-nav);
+        }
+
+
+        /* Main brand title */
+
+        .brand h1 {
+            font-size: 18px;
+            font-weight: 800;
+            color: var(--text-nav);
+            margin-bottom: -4px;
+
+        }
+
+
+        /* Brand subtitle */
+
+        .brand p {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-nav);
+        }
+
+
+        /* Logo image settings */
+
+        .nav-logo-img {
+            width: 45px;
+            height: auto;
+            transition: var(--transition);
+        }
+
+
+
+        /* ===========================================================
+           DESKTOP NAVIGATION MENU
+           Main website navigation links
+        =========================================================== */
+
+
+        /* Desktop Nav */
+        /* ===========================
+           Desktop Nav
+        =========================== */
+
+
+        nav {
+            margin-right: auto;
+        }
+
+
+        /* Navigation list layout */
+
+        nav ul {
+            display: flex;
+            gap: 5px;
+            list-style: none;
+        }
+
+
+        /* Navigation link design */
+
+        nav a {
+            position: relative;
+            overflow: hidden;
+
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+
+            padding: 10px 15px;
+
+            border-radius: 10px;
+
+            display: flex;
+            align-items: center;
+            gap: 8px;
+
+            color: var(--text-nav);
+
+            transition: all .35s cubic-bezier(.4, 0, .2, 1);
+        }
+
+
+        /* Navigation icons */
+
+        nav a i {
+            font-size: 15px;
+            transition: .35s;
+        }
+
+
+
+        /* ===========================================================
+           NAVIGATION BACKGROUND EFFECT
+           Creates animated background when hovering links
+        =========================================================== */
+
+
+        /* تأثير الخلفية */
+
+        nav a::before {
+
+            content: "";
+
+            position: absolute;
+
+            inset: 0;
+
+            background: rgba(255, 255, 255, .12);
+
+            border-radius: 10px;
+
+            opacity: 0;
+
+            transform: scale(.8);
+
+            transition: .35s;
+
+            z-index: -1;
+        }
+
+
+
+        /* ===========================================================
+           NAVIGATION LIGHT REFLECTION EFFECT
+           Creates moving shine animation
+        =========================================================== */
+
+
+        /* انعكاس ضوئي */
+
+        nav a::after {
+
+            content: "";
+
+            position: absolute;
+
+            top: 0;
+
+            left: -120%;
+
+            width: 45%;
+
+            height: 100%;
+
+            background: linear-gradient(120deg,
+                    transparent,
+                    rgba(255, 255, 255, .35),
+                    transparent);
+
+            transition: .7s;
+        }
+
+
+
+        /* ===========================================================
+           NAVIGATION HOVER AND ACTIVE STATES
+        =========================================================== */
+
+
+        /* Hover */
+
+        nav a:hover,
+        nav a.active {
+
+            color: #fff;
+
+            transform: translateY(-3px);
+
+            box-shadow:
+                0 10px 25px rgba(0, 0, 0, .15);
+
+        }
+
+
+        /* Show background effect */
+
+        nav a:hover::before,
+        nav a.active::before {
+
+            opacity: 1;
+
+            transform: scale(1);
+        }
+
+
+        /* Move shine effect */
+
+        nav a:hover::after {
+
+            left: 160%;
+        }
+
+
+        /* Animate icon on hover */
+
+        nav a:hover i,
+        nav a.active i {
+
+            transform: rotate(-8deg) scale(1.15);
+
+            color: #fff;
+        }
+
+
+
+        /* ===========================================================
+           MOBILE MENU BUTTON
+           Hidden on desktop and displayed on smaller screens
+        =========================================================== */
+
+
+        /* Mobile Menu Button */
+
+        .menu-btn {
+            display: none;
+            font-size: 24px;
+            color: var(--primary);
+            cursor: pointer;
+            padding: 5px;
+            order: 1;
+        }
+
+
+        /* ===========================================================
+           MAIN CONTENT AREA
+           Controls the main page content layout
+        =========================================================== */
+
+
+        /* Main Content */
+
+        main {
+            order: 3;
+            flex-grow: 1;
+            padding: 40px 4%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+
+
+        /* ===========================================================
+           SEARCH BOX
+           Search input container and styling
+        =========================================================== */
+
+
+        .search-box {
+            width: 100%;
+            max-width: 400px;
+            position: relative;
+        }
+
+
+        /* Search input field */
+
+        .search-box input {
+            width: 100%;
+            padding: 10px 50px 10px 20px;
+            border-radius: 40px;
+            border: 2px solid #fff;
+            background: #fff;
+            box-shadow: var(--shadow-soft);
+            font-size: 15px;
+            transition: var(--transition);
+            outline: none;
+        }
+
+
+        /* Search input focus effect */
+
+        .search-box input:focus {
+            border-color: var(--text-muted);
+            box-shadow: 0 10px 30px rgba(0, 154, 135, 0.15);
+        }
+
+
+        /* Search icon position */
+
+        .search-box i {
+            position: absolute;
+            right: 22px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--primary);
+            font-size: 18px;
+        }
+
+
+
+        /* ===========================================================
+           TABS CONTAINER
+           Wrapper for switching between different sections
+        =========================================================== */
+
+
+        /* Tabs Container */
+
+        .tabs {
+
+            width: fit-content;
+
+            margin: 30px auto;
+
+            padding: 6px;
+
+
+            display: flex;
+
+            gap: 10px;
+
+
+            background: #eef6fb;
+
+
+            border-radius: 50px;
+
+
+            box-shadow:
+                inset 0 2px 8px rgba(0, 0, 0, .05);
+
+        }
+
+
+
+
+
+        /* ===========================================================
+           TAB BUTTON STYLE
+           Default tab button appearance
+        =========================================================== */
+
+
+
+        /* Button */
+
+        .tab-btn {
+
+
+            position: relative;
+
+
+            padding: 13px 28px;
+
+
+            border: none;
+
+            outline: none;
+
+
+            border-radius: 40px;
+
+
+            background: transparent;
+
+
+            color: #64748b;
+
+
+            font-size: 16px;
+
+            font-weight: 800;
+
+
+            cursor: pointer;
+
+
+            transition: .35s ease;
+
+        }
+
+
+
+
+
+
+
+        /* ===========================================================
+           ACTIVE TAB STATE
+           Selected tab design
+        =========================================================== */
+
+
+
+        /* Active */
+
+        .tab-btn.active {
+
+
+            color: white;
+
+
+            background:
+                linear-gradient(135deg,
+                    #2563eb,
+                    #229ed9,
+                    #06b6d4);
+
+
+            box-shadow:
+
+                0 10px 25px rgba(34, 158, 217, .35);
+
+
+        }
+
+
+
+
+
+
+
+        /* ===========================================================
+           TAB HOVER EFFECT
+           Effect when moving mouse over inactive tabs
+        =========================================================== */
+
+
+
+        /* Hover */
+
+        .tab-btn:not(.active):hover {
+
+
+            color: #229ed9;
+
+
+            background: white;
+
+
+        }
+
+
+
+
+
+
+
+        /* ===========================================================
+           TABS RESPONSIVE DESIGN
+           Adjust tabs layout on mobile screens
+        =========================================================== */
+
+
+
+        /* Mobile */
+
+        @media(max-width:600px) {
+
+
+            .tabs {
+
+                width: 90%;
+
+            }
+
+
+            .tab-btn {
+
+                flex: 1;
+
+                padding: 12px 10px;
+
+                font-size: 14px;
+
+            }
+
+
+        }
+
+
+        /*=====================================
+          SERVICES GRID SECTION
+          Controls the responsive cards layout
+        ======================================*/
+
+
+        /*=====================================
+        Modern Services Card 2026
+        ======================================*/
+
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            width: 100%;
+            max-width: 1300px;
+        }
+
+
+
+        /* Responsive grid layout
+           Automatically adjusts cards depending on screen size
+        */
+
+        .grid {
+
+            display: grid;
+
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+            gap: 22px;
+        }
+
+
+
+        /* ===========================================================
+           ICON COLORS VARIABLES
+           Gradient used for icons and card effects
+        =========================================================== */
+
+
+        :root {
+
+            --icon-gradient:
+                linear-gradient(135deg,
+                    #667eea 0%,
+                    #3b82f6 55%,
+                    #00bcd4 100%);
+
+        }
+
+
+
+
+
+        /* ===========================================================
+           SERVICE CARD
+           Main card container style
+        =========================================================== */
+
+
+        /* ========== CARD ========== */
+
+
+        .card {
+
+            position: relative;
+
+            min-height: 220px;
+
+            padding: 35px 25px;
+
+
+            background: #fff;
+
+
+            border-radius: 24px;
+
+
+            display: flex;
+
+            flex-direction: column;
+
+            align-items: center;
+
+            justify-content: center;
+
+
+            gap: 22px;
+
+
+            overflow: hidden;
+
+
+            border: 1px solid #edf2f7;
+
+
+            box-shadow:
+                0 12px 35px rgba(15, 23, 42, .06);
+
+
+            cursor: pointer;
+
+
+            transition: all .35s ease;
+
+        }
+
+
+
+
+
+        /* ===========================================================
+           CARD BACKGROUND DECORATION
+           Creates the soft circle effect behind the card
+        =========================================================== */
+
+
+
+        /* خلفية خفيفة */
+
+
+        .card::before {
+
+            content: "";
+
+            position: absolute;
+
+
+            width: 130px;
+
+            height: 130px;
+
+
+            top: -50px;
+
+            right: -50px;
+
+
+            background: var(--icon-gradient);
+
+
+            opacity: .08;
+
+
+            border-radius: 50%;
+
+
+            transition: .45s ease;
+
+        }
+
+
+
+
+
+
+        /* ===========================================================
+           ICON CIRCLE CONTAINER
+           Circle wrapper around service icons
+        =========================================================== */
+
+
+
+        /* ========== ICON ========== */
+
+
+        .icon-wrapper {
+
+
+            width: 90px;
+
+            height: 90px;
+
+
+            border-radius: 50%;
+
+
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+
+
+            background:
+                linear-gradient(145deg,
+                    #e8f8ff,
+                    #f3f6ff);
+
+
+            box-shadow:
+
+                0 12px 25px rgba(59, 130, 246, .15);
+
+
+
+            transition: .35s ease;
+
+
+            position: relative;
+
+            z-index: 2;
+
+        }
+
+
+
+
+
+
+        /* Icon gradient text effect */
+
+
+        .icon-wrapper i,
+        .icon-wrapper svg {
+
+
+            font-size: 48px;
+
+
+            background: var(--icon-gradient);
+
+
+            -webkit-background-clip: text;
+
+
+            color: transparent;
+
+
+            transition: .35s ease;
+
+        }
+
+
+
+
+
+
+
+        /* ===========================================================
+           CARD TITLE TEXT
+           Service card heading
+        =========================================================== */
+
+
+        /* ========== TEXT ========== */
+
+
+        .card h3 {
+
+            margin: 0;
+
+
+            position: relative;
+
+            z-index: 2;
+
+
+            font-size: 17px;
+
+
+            font-weight: 800;
+
+
+            color: #111827;
+
+
+            text-align: center;
+
+
+            transition: .3s ease;
+
+        }
+
+
+
+
+
+
+
+
+        /* ===========================================================
+           CARD HOVER EFFECTS
+           Animation when user moves mouse over card
+        =========================================================== */
+
+
+
+        /* ========== HOVER ========== */
+
+
+        .card:hover {
+
+
+            transform:
+                translateY(-8px);
+
+
+            border-color: #60a5fa;
+
+
+            box-shadow:
+
+                0 20px 45px rgba(59, 130, 246, .20);
+
+
+        }
+
+
+
+
+
+        /* Expand background circle on hover */
+
+        .card:hover::before {
+
+
+            width: 260px;
+
+            height: 260px;
+
+
+            opacity: .15;
+
+        }
+
+
+
+
+
+        /* Icon circle hover animation */
+
+        .card:hover .icon-wrapper {
+
+
+            background: var(--icon-gradient);
+
+
+            transform:
+                scale(1.08);
+
+
+
+            box-shadow:
+
+                0 18px 35px rgba(59, 130, 246, .35);
+
+
+        }
+
+
+
+
+
+        /* Change icon color on hover */
+
+        .card:hover .icon-wrapper i,
+        .card:hover .icon-wrapper svg {
+
+
+            color: white;
+
+            transform: scale(1.1);
+
+        }
+
+
+
+
+
+        /* Change title color on hover */
+
+        .card:hover h3 {
+
+
+            color: #2563eb;
+
+        }
+
+
+
+
+
+        /* Card click effect */
+
+        .card:active {
+
+
+            transform: scale(.97);
+
+        }
+
+        /* ===========================================================
+           CARD MOBILE RESPONSIVE
+           Adjust service cards for small screens
+        =========================================================== */
+
+
+        /* ========== MOBILE ========== */
+
+
+        @media(max-width:600px) {
+
+
+            .card {
+
+                min-height: 170px;
+
+                padding: 25px 15px;
+
+                gap: 15px;
+
+            }
+
+
+
+            /* Resize icon container on mobile */
+
+            .icon-wrapper {
+
+
+                width: 72px;
+
+                height: 72px;
+
+            }
+
+
+
+            /* Resize icons on mobile */
+
+            .icon-wrapper i,
+            .icon-wrapper svg {
+
+                font-size: 32px;
+
+            }
+
+
+
+            /* Adjust card title size */
+
+            .card h3 {
+
+                font-size: 15px;
+
+            }
+
+
+        }
+
+
+
+
+
+
+
+
+
+        /*=====================================
+          CARD TITLE SETTINGS
+          Additional title customization
+        ======================================*/
+
+
+        /*=====================================
+        Title
+        ======================================*/
+
+        .card h3 {
+
+            margin-top: 18px;
+
+            font-size: 16px;
+
+            font-weight: 700;
+
+            color: #1f2937;
+
+            line-height: 1.6;
+
+            text-align: center;
+        }
+
+
+
+
+
+        /*=====================================
+          CARD ARROW ICON
+          Controls arrow style and animation
+        ======================================*/
+
+
+        /*=====================================
+        Arrow
+        ======================================*/
+
+        .card-arrow {
+
+            margin-top: 18px;
+
+            font-size: 17px;
+
+            color: #94a3b8;
+
+            transition: .35s;
+        }
+
+
+        /* Move arrow when hovering card */
+
+        .card:hover .card-arrow {
+
+            color: var(--text-main);
+
+            transform: translateX(-6px);
+        }
+
+
+
+
+
+
+        /*=====================================
+          TABLET RESPONSIVE DESIGN
+          Cards layout for medium screens
+        ======================================*/
+
+
+        /*=====================================
+        Tablet
+        ======================================*/
+
+        @media(max-width:992px) {
+
+            .grid {
+
+                grid-template-columns: repeat(2, 1fr);
+
+                gap: 18px;
+            }
+
+            .card {
+
+                min-height: 170px;
+
+                padding: 20px;
+            }
+
+            .icon-wrapper {
+
+                width: 80px;
+
+                height: 80px;
+
+                font-size: 45px;
+            }
+
+            .card h3 {
+
+                font-size: 15px;
+            }
+
+        }
+
+
+
+
+
+
+        /*=====================================
+          PHONE RESPONSIVE DESIGN
+          Single column card layout
+        ======================================*/
+
+
+        /*=====================================
+        Mobile
+        ======================================*/
+
+        @media(max-width:650px) {
+
+            .grid {
+
+                grid-template-columns: 1fr;
+
+                gap: 14px;
+            }
+
+            .card {
+
+                min-height: auto;
+
+                padding: 18px;
+
+                flex-direction: row;
+
+                justify-content: space-between;
+
+                align-items: center;
+
+                text-align: right;
+            }
+
+            .icon-wrapper {
+
+                margin-left: 14px;
+
+                width: 60px;
+
+                height: 60px;
+
+                font-size: 30px !important;
+
+                flex-shrink: 0;
+            }
+
+            .card h3 {
+
+                flex: 1;
+
+                margin: 0;
+
+                text-align: right;
+
+                font-size: 15px;
+            }
+
+            .card-arrow {
+
+                margin: 0;
+
+                font-size: 18px;
+            }
+
+        }
+
+
+
+
+
+
+
+        /* ===========================================================
+           FOOTER SECTION
+           Website bottom footer design
+        =========================================================== */
+
+
+        footer {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+                0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            order: 4;
+            background: var(--bg-gradient);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(0, 168, 150, 0.06);
+            padding: 25px;
+            text-align: center;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-nav);
+            margin-top: auto;
+        }
+
+
+
+
+
+
+        /* ===========================================================
+           MOBILE PROFILE MENU
+           Dropdown user menu for small screens
+        =========================================================== */
+
+
+        /* الزر مخفي على الكمبيوتر */
+
+        .profile-menu-btn {
+            display: none;
+        }
+
+
+
+        /* Small screen settings */
+
+
+        /* الشاشات الصغيرة */
+
+        @media (max-width:750px) {
+
+
+            /* User details alignment */
+
+            .user-side {
+
+                display: flex;
+                align-items: center;
+                justify-content: space-between !important;
+                padding: 0 !important;
+                width: 100%;
+            }
+
+            /* Show profile menu button */
+
+            .profile-menu-btn {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 42px;
+                height: 42px;
+                border: none;
+                border-radius: 50%;
+                background: #f1f5f9;
+                color: var(--text-main);
+                cursor: pointer;
+                font-size: 18px;
+            }
+
+
+
+            /* Mobile profile menu */
+
+            .profile-menu {
+
+                position: relative;
+
+                width: 100%;
+
+                display: flex;
+
+                flex-direction: column;
+
+                gap: 8px;
+
+                background: #fff;
+
+                border-radius: 18px;
+
+                overflow: hidden;
+
+                max-height: 0;
+
+                padding: 0;
+
+                border: none;
+
+                box-shadow: none;
+
+                opacity: 0;
+
+                transform: translateY(-8px);
+
+                transition:
+                    max-height .35s ease,
+                    padding .35s ease,
+                    opacity .35s ease,
+                    transform .35s ease,
+                    box-shadow .35s ease;
+
+            }
+
+
+
+
+            /* Full width action buttons on mobile */
+
+            .profile-menu .btn-action {
+
+                width: 100%;
+
+                min-height: 44px;
+
+                padding: 10px 14px;
+
+                display: flex;
+
+                align-items: center;
+
+                justify-content: center;
+
+                gap: 10px;
+
+                font-size: 13px;
+
+                font-weight: 700;
+
+                border-radius: 12px;
+
+                transition: .25s;
+
+            }
+
+            .profile-menu .btn-action i {
+
+                width: 20px;
+
+                font-size: 15px;
+
+                text-align: center;
+
+            }
+
+            .profile-menu .btn-action:hover {
+
+                transform: translateX(-4px);
+
+            }
+
+
+
+
+
+        }
+
+        /* ===========================================================
+           MAIN RESPONSIVE SETTINGS
+           Controls layout changes for tablets and mobile devices
+        =========================================================== */
+
+
+        /* ===========================================================
+           RESPONSIVE
+        =========================================================== */
+
+
+        @media (max-width: 1200px) {
+            .change-password-page {
+                padding: 30px 15px !important;
+
+            }
+
+            .index-main {
+                padding-top: 0px !important;
+            }
+
+            /* Mobile header layout */
+
+            header {
+                order: 1;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                /* هذا يحافظ على التباعد الصحيح */
+                padding: 10px 4% !important;
+                flex-wrap: nowrap;
+            }
+
+
+
+            /* Brand position on small screens */
+
+            .brand {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                order: 1;
+                /* الشعار أولاً */
+            }
+
+
+
+            /* Mobile menu button style */
+
+            .menu-btn {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: 42px;
+                height: 42px;
+                border-radius: 2px;
+                background: rgba(255, 255, 255, .15);
+                color: #fff;
+                font-size: 20px;
+                margin-left: 0;
+                order: 2;
+
+            }
+
+
+
+
+            /* ===================================================
+                   MOBILE NAVIGATION MENU
+                   Hidden dropdown navigation
+                =================================================== */
+
+
+            /* في الـ CSS الخاص بالشاشات الصغيرة */
+
+            nav {
+                position: absolute;
+                top: 100%;
+                left: 0;
+
+                width: 100%;
+
+                background: var(--bg-gradient);
+
+                overflow: hidden;
+
+                max-height: 0;
+
+                transition: max-height .35s ease;
+
+                box-shadow: 0 10px 30px rgba(0, 0, 0, .15);
+
+                z-index: 999;
+            }
+
+
+
+            /* Open mobile navigation */
+
+            nav.show {
+                max-height: 500px;
+                /* أو 100vh إذا القائمة طويلة */
+            }
+
+
+
+            /* Change links direction to vertical */
+
+            nav ul {
+                display: flex;
+                flex-direction: column;
+                gap: 8px;
+                padding: 15px;
+            }
+
+
+
+            /* Full width mobile links */
+
+            nav a {
+                width: 100%;
+            }
+
+
+
+
+
+
+
+            /* ===================================================
+               TOP PROFILE RESPONSIVE
+               User profile section on small screens
+            =================================================== */
+
+
+            /*======================
+                Top Profile
+            ======================*/
+
+
+            .top-profile-bar {
+                order: 2;
+                display: flex;
+                flex-direction: column;
+
+                gap: 18px;
+
+                padding: 20px;
+            }
+
+
+
+            /* User details alignment */
+
+            .user-side {
+
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                gap: 15px;
+
+                text-align: right;
+            }
+
+
+
+            /* User icon size */
+
+            .user-icon {
+
+                width: 48px;
+                height: 48px;
+            }
+
+
+
+            /* User name size */
+
+            .user-details strong {
+
+                font-size: 16px;
+            }
+
+
+
+            /* User description size */
+
+            .user-details span {
+
+                font-size: 12px;
+            }
+
+
+
+
+
+            /* ===================================================
+               RESPONSIVE SEARCH BOX
+            =================================================== */
+
+
+            /* Search */
+
+            .search-box {
+                order: 3;
+            }
+
+
+
+            /* Search icon responsive position */
+
+            .search-box i {
+
+                right: 20px;
+            }
+
+
+
+
+
+            /* ===================================================
+               ACTION BUTTONS RESPONSIVE
+            =================================================== */
+
+
+            /* Buttons */
+
+            .actions-side {
+
+                order: 1;
+
+
+                flex-wrap: wrap;
+
+                justify-content: center;
+
+                gap: 10px;
+            }
+
+
+
+            /* Center buttons content */
+
+            .btn-action {
+
+                justify-content: center;
+            }
+
+
+
+
+
+            /* ===================================================
+               RESPONSIVE TABS
+            =================================================== */
+
+
+            /* Tabs */
+
+            .tabs {
+
+                max-width: 380px;
+
+                padding: 5px;
+
+                margin-bottom: 30px;
+            }
+
+
+
+            /* Smaller tab buttons */
+
+            .tab-btn {
+
+                padding: 10px;
+
+                font-size: 13px;
+            }
+
+
+            /* Cards */
+
+        }
+
+        /* ===========================================================
+           TABLET RESPONSIVE SETTINGS
+           Adjust main content and tabs for medium screens
+        =========================================================== */
+
+
+        /* ==================== 768 ==================== */
+
+
+        @media (max-width:768px) {
+
+
+            /* Reduce main page spacing */
+
+            main {
+
+                padding: 25px 15px;
+            }
+
+
+
+            /* Adjust tabs container width */
+
+            .tabs {
+
+                max-width: 320px;
+            }
+
+
+
+            /* Adjust tab button size */
+
+            .tab-btn {
+
+                font-size: 13px;
+
+                padding: 9px;
+            }
+
+
+        }
+
+
+
+
+
+
+        /* ===========================================================
+           SMALL MOBILE RESPONSIVE SETTINGS
+           Layout changes for very small devices
+        =========================================================== */
+
+
+        /* ==================== 500 ==================== */
+
+
+        @media (max-width:500px) {
+
+
+
+            /* Full width tabs */
+
+            .tabs {
+
+                max-width: 100%;
+            }
+
+
+
+            /* Smaller tab text */
+
+            .tab-btn {
+
+                font-size: 12px;
+            }
+
+
+
+            /* Reduce brand title size */
+
+            .brand h1 {
+
+                font-size: 15px;
+            }
+
+
+
+            /* Reduce brand subtitle */
+
+            .brand p {
+
+                font-size: 9px;
+            }
+
+
+
+            /* Smaller logo image */
+
+            .nav-logo-img {
+
+                width: 35px;
+            }
+
+
+
+            /* Align user information */
+
+            .user-side {
+
+                justify-content: flex-start;
+            }
+
+
+
+            /* User name mobile size */
+
+            .user-details strong {
+                font-size: 15px;
+            }
+
+
+
+
+            /* Stack action buttons vertically */
+
+            .actions-side {
+
+                display: grid;
+
+                grid-template-columns: 1fr;
+
+                width: 100%;
+            }
+
+
+
+            /* Full width buttons */
+
+            .btn-action {
+
+                width: 100%;
+            }
+
+
+
+            /* Footer text size */
+
+            footer {
+                padding: 23px;
+
+            }
+
+            footer p {
+                font-size: 13px;
+            }
+
+
+        }
+
+
+
+
+
+
+        /* ================================================================================================================================================================== */
+
+        /* ===========================================================
+           LOGIN PAGE SECTION
+           Contains login screen design and authentication UI
+        =========================================================== */
+
+
+        /* Login Page */
+
+
+
+        /* Page background */
+
+        /* خلفية الصفحة */
+
+        .login-page {
+            background: #f8fafb;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+
+
+
+
+
+        /* ===========================================================
+           LOGIN VALIDATION STYLE
+           Error states for inputs and messages
+        =========================================================== */
+
+
+        /* vildate code */
+
+
+
+        /* Error input effect */
+
+        /* تأثير الخطأ للخانات */
+
+        .field-wrapper.has-error input {
+            border-color: #e63946 !important;
+            background: rgba(230, 57, 70, 0.03) !important;
+            animation: shakeEffect 0.4s ease-in-out;
+        }
+
+
+
+        /* Change icon color when input has error */
+
+        .field-wrapper.has-error i {
+            color: #e63946 !important;
+        }
+
+
+
+
+        /* Error message text style */
+
+        /* نص التنبيه المنساب */
+
+        .error-message-text {
+            color: #e63946;
+            font-size: 12px;
+            font-weight: 700;
+            margin-top: 6px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            animation: fadeInError 0.3s ease-out;
+        }
+
+
+
+
+
+
+        /* ===========================================================
+           LOGIN MAIN WRAPPER
+           Centers login card inside page
+        =========================================================== */
+
+
+        /* Main Wrapper */
+
+        .main-wrapper {
+            min-height: calc(var(--vh, 1vh) * 100);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+
+
+
+        /* Login page grid container */
+
+        .dashboard-grid {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 1100px;
+            grid-template-columns: 1.3fr 1fr;
+            gap: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* ===========================================================
+           LOGIN GLASS CARD
+           Main login form container with glass style effect
+        =========================================================== */
+
+
+        /* الكروت المدمجة جداً مع الحفاظ الكامل على التصميم الزجاجي الفخم */
+
+        .glass-card {
+            width: 650px;
+            background-color: var(--white1);
+            border: 1px solid var();
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: 24px;
+            padding: 18px 35px;
+            box-shadow: var(--card-shadow1);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            transition: var(--transition1);
+
+        }
+
+
+
+        /* Top gradient line decoration */
+
+        .glass-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: var(--bg-gradient);
+            transition: var(--transition1);
+        }
+
+
+
+        /* Card hover movement effect */
+
+        .glass-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 25px 50px #0076b531;
+        }
+
+
+
+
+
+
+        /* ===========================================================
+           LOGIN HEADER AREA
+           Logo, title and description
+        =========================================================== */
+
+
+        /* كارت تسجيل الدخول */
+
+        .login-section .header-area {
+            text-align: center;
+            margin-bottom: 18px;
+        }
+
+
+
+        /* Header main title */
+
+        .header-area h1 {
+            font-size: 10px;
+            font-weight: 800;
+            color: var(--primary);
+            letter-spacing: -0.5px;
+        }
+
+
+
+        /* Custom text title */
+
+        .text h1 {
+            font-size: 10px;
+            font-weight: 800;
+            color: #0f89c2 !important;
+            letter-spacing: -0.5px;
+        }
+
+
+
+        /* Header description */
+
+        .header-area p {
+            font-size: 13px;
+            color: var(--text-muted1);
+            margin-top: 4px;
+        }
+
+
+
+
+
+
+
+        /* ===========================================================
+           LOGIN FORM ELEMENTS
+           Labels and input fields design
+        =========================================================== */
+
+
+        /* تقليل هوامش الحقول وخانات الإدخال لتوفير مساحة عمودية */
+
+
+        .form-group {
+            margin-bottom: 6px !important;
+        }
+
+
+
+        /* Input label */
+
+        .form-group label {
+            display: block;
+            font-size: 13.5px;
+            font-weight: 700;
+            margin-bottom: 6px;
+            color: var(--text-muted);
+        }
+
+
+
+        /* Input container with icon */
+
+        .field-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+
+
+        /* Input icon */
+
+        .field-wrapper i {
+            position: absolute;
+            right: 16px;
+            color: var(--text-muted1);
+            font-size: 15px;
+            transition: var(--transition1);
+        }
+
+
+
+        /* Main input style */
+
+        .field-wrapper input {
+            width: 100%;
+            padding: 11px 45px 11px 20px;
+            /* تصغير حجم الخانات لتصبح رشيقة ولا تأخذ مساحة كبيرة */
+            border: 2px solid #e4edf2;
+            background: #fbfcfd;
+            border-radius: 12px;
+            font-size: 14px;
+            outline: none;
+            font-weight: 500;
+            transition: var(--transition1);
+        }
+
+
+
+
+
+
+        /* ===========================================================
+           INPUT FOCUS EFFECTS
+           Change border, shadow and icon style
+        =========================================================== */
+
+
+
+        .input-box input:focus {
+            outline: none;
+            border-color: var(--text-second);
+            background: #fff;
+            box-shadow: 0 0 0 5px #0076b51a;
+        }
+
+
+
+        .field-wrapper input:focus {
+            outline: none;
+            border-color: var(--text-second);
+            box-shadow: 0 0 0 5px #0076b512;
+            background: #fff;
+        }
+
+
+
+        /* First icon focus effect */
+
+        .field-wrapper input:focus+i {
+            color: var(--primary) !important;
+            transform: scale(1.05);
+        }
+
+
+
+        /* Second icon focus effect */
+
+        .field-wrapper input:focus+i+i {
+            color: var(--primary) !important;
+        }
+
+
+
+
+
+
+        /* ===========================================================
+           PASSWORD VISIBILITY BUTTON
+           Eye icon for showing and hiding password
+        =========================================================== */
+
+
+        .password-toggle {
+            position: absolute;
+            left: 16px;
+            right: auto !important;
+            cursor: pointer;
+            z-index: 5;
+        }
+
+
+
+
+
+
+        /* ===========================================================
+           REMEMBER ME AND FORGOT PASSWORD AREA
+        =========================================================== */
+
+
+        .meta-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 18px;
+            font-size: 13px;
+        }
+
+
+
+        /* Remember me checkbox */
+
+        .check-container {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            color: var(--text-muted1);
+            user-select: none;
+        }
+
+
+
+        .check-container input {
+            accent-color: var(--text-main);
+            width: 16px;
+            height: 16px;
+            cursor: pointer;
+        }
+
+
+
+        /* Forgot password link */
+
+        .forgot-link {
+            color: #344054;
+            text-decoration: none;
+            font-weight: 700;
+            transition: var(--transition1);
+        }
+
+
+
+        .forgot-link:hover {
+            text-decoration: underline;
+        }
+
+        /* ===========================================================
+           LOGIN ACTION BUTTONS
+           Main buttons used inside login forms
+        =========================================================== */
+
+
+        /*  Smart buttons */
+
+        .btn-action2 {
+            width: 100%;
+            padding: 11px;
+            border-radius: 12px;
+            font-size: 14.5px;
+            font-weight: 700;
+            cursor: pointer;
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: var(--transition1);
+        }
+
+
+
+        /* Main submit button */
+
+        .btn-submit {
+            background: var(--bg-gradient);
+            color: var(--white1);
+            box-shadow: 0 8px 20px rgba(0, 168, 150, 0.15);
+        }
+
+
+
+        /* Submit button hover animation */
+
+        .btn-submit:hover {
+            transform: translateY(-3px);
+            background: linear-gradient(135deg, #0077B5, #229ED9, #37B7F3);
+            box-shadow: 0 0 25px rgba(34, 159, 217, 0.227);
+        }
+
+
+
+
+
+
+
+        /* ===========================================================
+           DIVIDER SECTION
+           Separator line between login methods
+        =========================================================== */
+
+
+        .divider-container {
+            display: flex;
+            align-items: center;
+            text-align: center;
+            margin: 14px 0;
+            color: var(--text-muted1);
+            font-size: 12.5px;
+            font-weight: 600;
+        }
+
+
+
+        /* Divider left and right lines */
+
+        .divider-container::before,
+        .divider-container::after {
+            content: '';
+            flex: 1;
+            border-bottom: 1px dashed #cbd5e1;
+        }
+
+
+
+        /* Left divider spacing */
+
+        .divider-container:not(:empty)::before {
+            margin-left: .5em;
+        }
+
+
+
+        /* Right divider spacing */
+
+        .divider-container:not(:empty)::after {
+            margin-right: .5em;
+        }
+
+
+
+
+
+
+
+
+        /* ===========================================================
+           SSO LOGIN BUTTON
+           Alternative login method button
+        =========================================================== */
+
+
+        .btn-sso {
+            background: transparent;
+            border: 2px solid var(--accent-orange1);
+            color: var(--accent-orange1);
+            position: relative;
+            z-index: 1;
+        }
+
+
+
+        /* SSO background animation layer */
+
+        .btn-sso::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--accent-orange1);
+            z-index: -1;
+            transform: scaleX(0);
+            transform-origin: right;
+            transition: var(--transition1);
+            border-radius: 10px;
+        }
+
+
+
+        /* Change text color on hover */
+
+        .btn-sso:hover {
+            color: var(--white1);
+        }
+
+
+
+        /* Expand background animation */
+
+        .btn-sso:hover::before {
+            transform: scaleX(1);
+            transform-origin: left;
+        }
+
+
+
+
+
+
+
+
+        /* ===========================================================
+           HELP / TROUBLE LOGIN TEXT
+        =========================================================== */
+
+
+        .trouble-text {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 13px;
+            color: var(--text-muted1);
+        }
+
+
+
+        /* Help link */
+
+        .trouble-text a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+
+
+        .trouble-text a:hover {
+            text-decoration: underline;
+        }
+
+
+
+
+
+
+
+
+        /* ===========================================================
+           LOGIN BRAND AREA
+           Logo and system name inside login card
+        =========================================================== */
+
+
+        .glass-card .brand2 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+
+
+        /* Login logo image */
+
+        .brand2 img {
+            width: 13%;
+        }
+
+
+
+        /* Login brand title */
+
+        .brand2 .text h1 {
+            color: var(--text-main);
+            font-size: 18px;
+        }
+
+
+        /* ===========================================================
+           CUSTOM POPUP OVERLAY
+           Full screen background layer behind popup window
+        =========================================================== */
+
+
+        /* Popup Background */
+
+        .custom-popup-overlay {
+
+            position: fixed;
+
+            inset: 0;
+
+            background: rgba(0, 0, 0, .3);
+
+            backdrop-filter: blur(8px);
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            z-index: 10000;
+
+
+            opacity: 0;
+
+            visibility: hidden;
+
+            transition: .3s;
+
+        }
+
+
+
+
+
+        /* ===========================================================
+           ACTIVE POPUP STATE
+           Makes popup visible when active class is added
+        =========================================================== */
+
+
+        /* Show */
+
+        .custom-popup-overlay.active {
+
+            opacity: 1;
+
+            visibility: visible;
+
+        }
+
+
+
+
+
+
+
+        /* ===========================================================
+           POPUP CARD DESIGN
+           Main popup message container
+        =========================================================== */
+
+
+        /* Card */
+
+        .custom-popup-card {
+
+            width: 350px;
+
+            padding: 35px 25px;
+
+
+            background: rgba(255, 255, 255, .75);
+
+            backdrop-filter: blur(16px);
+
+
+            border-radius: 20px;
+
+
+            text-align: center;
+
+
+            transform: scale(.7);
+
+            transition: .35s;
+
+
+            box-shadow:
+                0 25px 50px rgba(0, 0, 0, .1);
+
+        }
+
+
+
+
+
+
+
+        /* ===========================================================
+           POPUP OPEN ANIMATION
+           Smooth scale animation when popup appears
+        =========================================================== */
+
+
+        /* Animation */
+
+        .custom-popup-overlay.active .custom-popup-card {
+
+            transform: scale(1);
+
+        }
+
+
+
+
+
+
+
+        /* ===========================================================
+           POPUP ICON STYLE
+           Circle icon displayed inside popup
+        =========================================================== */
+
+
+        /* Icon */
+
+        .popup-icon-box {
+
+            width: 75px;
+
+            height: 75px;
+
+            margin: 0 auto 20px;
+
+
+            border-radius: 50%;
+
+
+            background: #0076b525;
+
+            color: #0077B5;
+
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+
+            font-size: 38px;
+
+        }
+
+
+
+
+
+
+
+
+        /* ===========================================================
+           POPUP TEXT CONTENT
+           Popup title and description
+        =========================================================== */
+
+
+        /* Text */
+
+        .custom-popup-card h2 {
+
+            font-size: 22px;
+
+            margin-bottom: 10px;
+
+        }
+
+
+
+        .custom-popup-card p {
+
+            color: #555;
+
+            margin-bottom: 25px;
+
+        }
+
+
+
+
+
+
+
+
+        /* ===========================================================
+           POPUP CONFIRM BUTTON
+           Main action button inside popup
+        =========================================================== */
+
+
+        /* Button */
+
+        .custom-popup-btn {
+
+            width: 100%;
+
+            padding: 12px 30px;
+
+            border: none;
+
+            border-radius: 12px;
+
+            background:
+                linear-gradient(135deg,
+                    #37B7F3,
+                    #229ED9,
+                    #0077B5);
+
+            color: #fff;
+
+            font-size: 15px;
+
+            font-weight: 700;
+
+            cursor: pointer;
+
+            transition: all .35s ease;
+
+            box-shadow:
+                0 10px 25px rgba(34, 158, 217, .30);
+
+        }
+
+
+
+
+
+
+
+
+        /* ===========================================================
+           POPUP BUTTON HOVER EFFECT
+        =========================================================== */
+
+
+        /* Hover */
+
+        .custom-popup-btn:hover {
+
+            transform: translateY(-3px);
+
+            background:
+                linear-gradient(135deg,
+                    #0077B5,
+                    #229ED9,
+                    #37B7F3);
+
+            box-shadow:
+                0 15px 35px rgba(34, 158, 217, .45);
+
+        }
+
+
+
+
+
+
+
+        /* ===========================================================
+           POPUP BUTTON CLICK EFFECT
+        =========================================================== */
+
+
+        /* Click */
+
+        .custom-popup-btn:active {
+
+            transform: scale(.96);
+
+        }
+
+        /* ============================
+           LOGIN RESPONSIVE DESIGN
+           Makes login page fit different screen sizes
+        ============================ */
+
+
+        /* ============================
+           SMALL LAPTOP SCREENS
+           Adjust login container width
+        ============================ */
+
+
+        /*   SMALL LAPTOP SCREENS   */
+
+        @media (max-width: 1200px) {
+
+            .dashboard-grid {
+                max-width: 950px;
+                gap: 18px;
+            }
+
+            .glass-card {
+                max-width: 550px;
+                width: 100%;
+            }
+
+        }
+
+
+
+
+
+
+        /* ============================
+           TABLET SCREENS
+           Change login layout from grid to column
+        ============================ */
+
+
+        /* Tablet */
+
+        @media (max-width: 992px) {
+
+            .main-wrapper {
+                padding: 20px;
+            }
+
+
+            /* Stack login sections vertically */
+
+            .dashboard-grid {
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+            }
+
+
+            /* Full responsive card width */
+
+            .glass-card {
+                width: 100%;
+                max-width: 650px;
+            }
+
+        }
+
+
+
+
+
+
+
+        /* ============================
+           SMALL TABLETS
+           Adjust form sizes and spacing
+        ============================ */
+
+
+        /* Small phons */
+
+        @media (max-width: 768px) {
+
+
+
+            /* Login page positioning */
+
+            .login-page {
+                position: relative;
+            }
+
+
+
+            /* Reduce wrapper padding */
+
+            .main-wrapper {
+                padding: 15px;
+            }
+
+
+
+            /* Smaller login card */
+
+            .glass-card {
+                padding: 22px;
+                border-radius: 20px;
+            }
+
+
+
+            /* Logo responsive size */
+
+            .brand2 img {
+                width: 65px;
+            }
+
+
+
+            /* Brand text responsive size */
+
+            .brand2 .text h1 {
+                font-size: 17px;
+            }
+
+
+
+            /* Label responsive size */
+
+            .form-group label {
+                font-size: 13px;
+            }
+
+
+
+            /* Input responsive spacing */
+
+            .field-wrapper input {
+                padding: 11px 42px;
+                font-size: 14px;
+            }
+
+
+
+            /* Button responsive size */
+
+            .btn-action2 {
+                padding: 12px;
+                font-size: 14px;
+            }
+
+        }
+
+
+
+
+
+
+
+
+        /* ============================
+           MOBILE SCREENS
+           Optimized design for phones
+        ============================ */
+
+
+        /* Phons */
+
+        @media (max-width: 576px) {
+
+
+
+            /* Reduce main spacing */
+
+            .main-wrapper {
+                padding: 10px;
+            }
+
+
+
+            /* Mobile card style */
+
+            .glass-card {
+                padding: 20px 18px;
+                border-radius: 18px;
+            }
+
+
+
+            /* Header title mobile */
+
+            .header-area h1 {
+                font-size: 24px;
+            }
+
+
+
+            /* Header paragraph mobile */
+
+            .header-area p {
+                font-size: 13px;
+            }
+
+
+
+            /* Logo mobile size */
+
+            .brand2 img {
+                width: 60px;
+            }
+
+
+
+            /* Brand title mobile */
+
+            .brand2 .text h1 {
+                font-size: 16px;
+            }
+
+
+
+            /* Input mobile size */
+
+            .field-wrapper input {
+                padding: 11px 42px;
+                font-size: 14px;
+            }
+
+
+
+            /* Input icon mobile position */
+
+            .field-wrapper i {
+                right: 14px;
+            }
+
+
+
+            /* Password eye icon position */
+
+            .password-toggle {
+                left: 14px;
+            }
+
+
+
+            /* Button mobile font */
+
+            .btn-action2 {
+                font-size: 14px;
+            }
+
+
+
+            /* Divider mobile text */
+
+            .divider-container {
+                font-size: 12px;
+            }
+
+        }
+
+
+
+
+
+
+
+
+        /* ============================
+           VERY SMALL MOBILE SCREENS
+           Extra adjustments for tiny phones
+        ============================ */
+
+
+        /* So small phone*/
+
+        @media (max-width: 360px) {
+
+
+
+            /* Smaller card padding */
+
+            .glass-card {
+                padding: 18px 15px;
+            }
+
+
+
+            /* Smaller title */
+
+            .header-area h1 {
+                font-size: 21px;
+            }
+
+
+
+            /* Smaller logo */
+
+            .brand2 img {
+                width: 55px;
+            }
+
+
+
+            /* Smaller brand text */
+
+            .brand2 .text h1 {
+                font-size: 15px;
+            }
+
+
+
+            /* SSO button text */
+
+            .btn-sso span {
+                font-size: 12px;
+
+            }
+
+
+
+            /* Help link text */
+
+            .trouble-text a {
+                font-size: 12px;
+
+            }
+        }
+
+
+
+
+
+
+        /* Extra spacing for new password button */
+
+        .btn-newPassword {
+            margin-top: 20px;
+        }
+
+
+
+        /* **************************************************************************************************************************************************************************** */
+
+        /* ===========================================================
+           CHANGE PASSWORD PAGE
+           Main container for changing user password
+        =========================================================== */
+
+
+        .change-password-page {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 20px;
+            background: #f6f9fb;
+        }
+
+
+
+
+        /* ===========================================================
+           PASSWORD CARD
+           Main card that contains password change form
+        =========================================================== */
+
+
+        .password-card {
+            width: 100%;
+            max-width: 620px;
+            background: #fff;
+            border-radius: 24px;
+            padding: 35px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, .08);
+            border: 1px solid rgba(14, 122, 142, .08);
+            position: relative;
+            overflow: hidden;
+        }
+
+
+
+        /* Top gradient decoration line */
+
+        .password-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: var(--bg-gradient);
+        }
+
+
+
+
+
+
+
+        /* ===========================================================
+           CARD HEADER
+           Page title and lock icon
+        =========================================================== */
+
+
+        .card-header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+
+
+        /* Password lock icon circle */
+
+        .lock-icon {
+            width: 80px;
+            height: 80px;
+            margin: auto;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: var(--bg-gradient);
+            color: #fff;
+            font-size: 30px;
+            box-shadow: 0 15px 35px rgba(14, 122, 142, .25);
+            margin-bottom: 18px;
+        }
+
+
+
+        /* Card title */
+
+        .card-header h2 {
+            color: var(--text-main);
+            font-size: 28px;
+            font-weight: 800;
+        }
+
+
+
+        /* Card description */
+
+        .card-header p {
+            color: #7b8794;
+            margin-top: 8px;
+            font-size: 14px;
+        }
+
+
+
+
+
+
+
+
+        /* ===========================================================
+           PASSWORD FORM
+           Inputs and labels design
+        =========================================================== */
+
+
+        .form-group {
+            margin-bottom: 22px;
+        }
+
+
+
+        /* Input label */
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 14px;
+            font-weight: 700;
+            color: #344054;
+        }
+
+
+
+
+        /* Input wrapper */
+
+        .input-box {
+            position: relative;
+        }
+
+
+
+
+        /* Input main icon */
+
+        .input-box i:first-child {
+            position: absolute;
+            right: 18px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--primary);
+        }
+
+
+
+
+        /* Password input */
+
+        .input-box input {
+            width: 100%;
+            height: 54px;
+            border: 2px solid #e4edf2;
+            border-radius: 15px;
+            padding: 0 50px;
+            font-size: 15px;
+            transition: .35s;
+            background: #fbfcfd;
+        }
+
+
+
+
+        /* Input focus effect */
+
+        .input-box input:focus {
+            outline: none;
+            border-color: var(--text-second);
+            background: #fff;
+            box-shadow: 0 0 0 5px #0076b51a;
+        }
+
+
+
+
+
+
+
+        /* ===========================================================
+           READONLY USERNAME FIELD
+           Special style for disabled user information
+        =========================================================== */
+
+
+        .input-box.readonly input {
+            background: #f8fbfc;
+            font-weight: 700;
+            color: var(--primary);
+            box-shadow:
+                inset 0 0 0 1px rgba(14, 122, 142, .08),
+                0 8px 18px rgba(14, 122, 142, .05);
+        }
+
+
+
+
+
+
+
+        /* ===========================================================
+           PASSWORD VISIBILITY TOGGLE
+           Eye button to show or hide password
+        =========================================================== */
+
+
+        .toggle-password {
+
+            position: absolute;
+
+            left: 16px;
+
+            top: 50%;
+
+            transform: translateY(-50%);
+
+            width: 34px;
+            height: 34px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 50%;
+
+            cursor: pointer;
+
+            color: #94a3b8;
+
+            transition: .3s;
+        }
+
+
+
+        /* Center eye icon */
+
+        .toggle-password i {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            left: 16px;
+            top: 50%;
+
+        }
+
+
+
+        /* Toggle hover effect */
+
+        .toggle-password:hover {
+
+            background: #f1f5f9;
+
+            color: var(--text-main);
+        }
+
+
+
+
+        /* Adjust input spacing with icons */
+
+        .input-box input {
+
+            padding-right: 50px;
+            padding-left: 55px;
+        }
+
+
+
+
+
+
+
+
+        /* ===========================================================
+           PASSWORD STRENGTH INDICATOR
+           Shows password security level
+        =========================================================== */
+
+
+        .password-strength {
+            margin-top: 12px;
+        }
+
+
+
+        /* Strength background bar */
+
+        .strength-bar {
+            width: 100%;
+            height: 8px;
+            border-radius: 20px;
+            background: #edf2f7;
+            overflow: hidden;
+        }
+
+
+
+        /* Strength progress value */
+
+        #strengthFill {
+            display: block;
+            width: 0%;
+            height: 100%;
+            border-radius: 20px;
+            transition: .4s;
+        }
+
+
+
+        /* Strength text */
+
+        #strengthText {
+            display: block;
+            margin-top: 8px;
+            font-weight: 700;
+        }
+
+
+
+
+
+
+
+
+        /* ===========================================================
+           VALIDATION MESSAGES
+           Password match and phone validation text
+        =========================================================== */
+
+
+        #matchText,
+        #phoneText {
+            display: block;
+            margin-top: 8px;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+
+
+        /* ===========================================================
+           FORM ACTION BUTTONS
+           Contains save and reset buttons
+        =========================================================== */
+
+
+        .button-group {
+            display: flex;
+            gap: 15px;
+            margin-top: 35px;
+        }
+
+
+
+        /* General style for all form buttons */
+
+        .button-group button {
+            flex: 1;
+            height: 55px;
+            border: none;
+            border-radius: 16px;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: 700;
+            transition: .35s;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+
+
+
+
+
+
+        /* ===========================================================
+           SAVE BUTTON
+           Submit button used to save updated information
+        =========================================================== */
+
+
+        .btn-save {
+            background: var(--bg-gradient);
+            color: #fff;
+            box-shadow: 0 12px 30px rgba(14, 122, 142, .22);
+        }
+
+
+
+        /* Save button hover animation */
+
+        .btn-save:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 18px 35px rgba(14, 122, 142, .28);
+        }
+
+
+
+
+
+
+
+        /* ===========================================================
+           RESET BUTTON
+           Button used to clear or reset form fields
+        =========================================================== */
+
+
+        .btn-cancel {
+            background: #eef4f6;
+            color: #56606a;
+        }
+
+
+
+        /* Reset button hover effect */
+
+        .btn-cancel:hover {
+            background: #dfe8eb;
+        }
+
+
+
+
+
+
+
+
+        /* ===========================================================
+           TOAST NOTIFICATION
+           Success message popup after saving data
+        =========================================================== */
+
+
+        #toast {
+
+            position: fixed;
+
+            top: 25px;
+            left: 50%;
+
+            transform: translate(-50%, -80px);
+
+            opacity: 0;
+
+            visibility: hidden;
+
+            pointer-events: none;
+
+            display: flex;
+
+            align-items: center;
+            gap: 10px;
+
+            transition: .35s;
+
+            background: #fff;
+
+            color: #0e7a8e;
+
+            border-radius: 18px;
+
+            padding: 16px 25px;
+
+            box-shadow: 0 20px 45px rgba(0, 0, 0, .15);
+            z-index: 999999999;
+        }
+
+
+
+
+
+
+        /* ===========================================================
+           SHOW TOAST STATE
+           Displays notification with animation
+        =========================================================== */
+
+
+        #toast.show {
+
+            transform: translate(-50%, 0);
+
+            opacity: 1;
+
+            visibility: visible;
+
+            pointer-events: auto;
+        }
+
+
+
+
+
+
+        /* ===========================================================
+           TOAST ICON
+           Success icon style
+        =========================================================== */
+
+
+        #toast i {
+
+            font-size: 26px;
+
+            color: var(--primary-hover);
+        }
+
+
+        /* ===========================================================
+           CHANGE PASSWORD RESPONSIVE DESIGN
+           Adjust password page layout for tablets and phones
+        =========================================================== */
+
+
+
+        @media(max-width:768px) {
+
+
+
+            /* Adjust password card size on tablet screens */
+
+            .password-card {
+
+                max-width: 100%;
+
+                padding: 22px;
+
+                border-radius: 18px;
+            }
+
+
+
+            /* Reduce header title size */
+
+            .card-header h2 {
+
+                font-size: 22px;
+            }
+
+
+
+            /* Resize lock icon */
+
+            .lock-icon {
+
+                width: 65px;
+                height: 65px;
+
+                font-size: 24px;
+            }
+
+
+
+            /* Adjust input height and font */
+
+            .input-box input {
+
+                height: 48px;
+
+                font-size: 14px;
+            }
+
+
+
+            /* Stack buttons vertically */
+
+            .button-group {
+
+                flex-direction: column;
+            }
+
+
+
+            /* Full width buttons */
+
+            .button-group button {
+
+                width: 100%;
+            }
+
+
+
+            /* Save button spacing */
+
+            .btn-save {
+                padding: 10px;
+            }
+
+
+
+            /* Reset button spacing */
+
+            .btn-cancel {
+                padding: 10px;
+                ;
+
+            }
+
+        }
+
+
+
+
+
+
+
+
+
+        /* ===========================================================
+           SMALL MOBILE RESPONSIVE DESIGN
+           Extra adjustments for small phone screens
+        =========================================================== */
+
+
+
+        @media(max-width:500px) {
+
+
+
+            /* Toast message mobile size */
+
+            #toast {
+                padding: 12px 12px;
+                width: 80%;
+                font-size: 16px;
+            }
+
+
+
+            /* Reduce page spacing */
+
+            .change-password-page {
+
+                padding: 15px;
+            }
+
+
+
+            /* Smaller password card */
+
+            .password-card {
+
+                padding: 18px;
+            }
+
+
+
+            /* Reduce form spacing */
+
+            .form-group {
+
+                margin-bottom: 18px;
+            }
+
+
+
+            /* Reduce header spacing */
+
+            .card-header {
+
+                margin-bottom: 25px;
+            }
+
+
+
+            /* Smaller description text */
+
+            .card-header p {
+
+                font-size: 13px;
+            }
+
+
+
+            /* Adjust input spacing */
+
+            .input-box input {
+
+                padding-right: 45px;
+                padding-left: 50px;
+            }
+
+
+
+            /* Adjust password visibility button */
+
+            .toggle-password {
+
+                width: 30px;
+                height: 30px;
+
+                left: 12px;
+            }
+
+
+
+            /* Smaller lock icon */
+
+            .lock-icon {
+
+                width: 55px;
+                height: 55px;
+
+                font-size: 22px;
+            }
+
+
+
+            /* Smaller title */
+
+            .card-header h2 {
+
+                font-size: 20px;
+            }
+
+        }
